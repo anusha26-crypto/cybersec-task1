@@ -1,12 +1,12 @@
 # Lab Setup Report
 
-**Name:** _fill in_  **Date:** _fill in_
+**Name:** Anusha  **Date:** 25-12-2026
 
 ## Environment
-- Host OS and RAM: _fill in_
-- VirtualBox version: _fill in_
-- Kali version and IP: _fill in_
-- Metasploitable2 IP: _fill in_
+- Host OS and RAM: Windows,16 GB
+- VMware Workstation version :26.0.1.25688693
+- Kali version and IP:"2026.3",192.168.177.129/24
+- Metasploitable2 IP:192.168.177.128 
 
 ## Evidence
 Save screenshots in `screenshots/` with these names.
@@ -19,7 +19,7 @@ Save screenshots in `screenshots/` with these names.
 ![OpenSSL](../screenshots/openssl.png)
 
 ## Problems faced and fixes
-_fill in_
+Git was not installed,so I installed it with winget
 
 ## What I learned
-_fill in_
+ I set up an isolated lab in VMware with kali Linux and Metaspoiltable2 on a Host-only network. and metaspoiltable2 on a Host-only network. I checked IP addresses,tested the connection with ping,captured ICMP packets in Wireshark, tired symmetric encryption with openssl and pushed my work to Github.                                                                                   
